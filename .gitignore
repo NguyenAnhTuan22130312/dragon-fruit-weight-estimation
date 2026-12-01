@@ -1,0 +1,32 @@
+# Private research data
+dataset/
+data/
+private/
+*.csv
+*.xlsx
+
+# Trained models
+models/
+*.pth
+*.pt
+*.pkl
+*.npy
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Allow public sample data
+!dataset/
+dataset/*
+!dataset/samples/
+!dataset/sample_weights.csv
