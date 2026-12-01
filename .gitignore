@@ -1,5 +1,4 @@
 # Private research data
-dataset/
 data/
 private/
 *.csv
